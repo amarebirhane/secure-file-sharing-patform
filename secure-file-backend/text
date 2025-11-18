@@ -1,0 +1,7 @@
+THROTTLE_TTL=60000
+THROTTLE_LIMIT=10
+SENDGRID_API_KEY=your-key  # For emails
+AWS_REGION=us-east-1
+AWS_BACKUP_REGION=us-west-2
+JWT_REFRESH_SECRET=refresh-secret
+RSA_PRIVATE_KEY=your-rsa-key  # For key mgmt
